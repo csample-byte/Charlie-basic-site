@@ -1,0 +1,15 @@
+img {
+  width: 50vw;  
+  height: 50vh;
+  object-fit: cover; 
+}
+img {
+  width: 100vw;  
+  height: 100vh;
+  object-fit: cover; 
+}
+img {
+  width: 100vw;  
+  height: 100vh; 
+  object-fit: cover; 
+}
